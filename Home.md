@@ -1,0 +1,50 @@
+Welcome to the com.castsoftware.uc.powercenter wiki!
+
+>Target audience: This document is to be used in the use of Extension made available by the Community of CAST Users by IT professionals experienced in operating CAST AIP platform for Application analysis.
+***
+>Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.        
+The extension is published under GNU LGPL v3 open source license
+
+This extension provides a support for **Informatica PowerCenter** analysis, mostly oriented in quality checks, aligned with Informatica Velocity recommendations. This is not an audit solution, but can be used as a support for internal or external quality gate.    
+
+# Supported AIP Versions 
+| AIP version  | supported | comment                                                   |
+| ------------ |:---------:|-----------------------------------------------------------|
+| **AIP 8.3.3+**  | `Yes`     |        |
+| AIP 8.2.x    | `Yes`        |        |
+
+
+# Introduction
+This extension has been documented on confluence, so each page is attached in extension's **doc** folder.
+
+# How to start ?
+1. **Download** the extension
+1. Manage extension
+1. Preprocessor source code using the preprocessor BAT file
+1. Deliver preprocessed source code thanks to DMT entry **"Generic Extractor"**    
+
+# Content of this extension
+## Content of [Doc]
+1. **1. PWC DeliveryGuide v2.3.3.pdf**
+1. **2. PWC Installation Guide v2.3.3.pdf**
+1. **3. PWC Analysis Guide v2.3.3.pdf**
+1. **7. PWC Frequently Asked Questions v2.3.x.pdf**
+1. **8. PWC Workaround for incompatible versions v2.3.x.pdf**
+1. **CAST For PowerCenter - Quality Model.xlsx**
+1. **PowerCenter_metrics.chm**
+
+## Known Limitations
+* Does not support SQL Server as CAST Knowledge Base.     
+* The package has not been designed for Knowledge Discovery. Analysis is supposed to be standalone (without addition of sources nor targets, even when supported by AIP like databases).     
+* PowerCenter build SQL statements on the fly. They are not extracted since they stand in runtime logs. As such this dynamic SQL part is out of scope of current release.    
+
+## Release Notes
+
+## Version 2.3.1 Release Notes
+* First version on CAST Extend    
+
+## Version 2.3.2 Release Notes
+* Licence text files     
+
+## Version 2.3.3 Release Notes
+* Adding the PDF export again. No change in rest of the extension.       
