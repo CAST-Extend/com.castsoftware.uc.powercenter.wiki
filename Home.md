@@ -47,4 +47,7 @@ This extension has been documented on confluence, so each page is attached in ex
 * Licence text files     
 
 ## Version 2.3.3 Release Notes
-* Adding the PDF export again. No change in rest of the extension.       
+* Adding the PDF export again. No change in rest of the extension.     
+
+## Version 2.3.4 Release Notes
+FIXED SCRAIP-35019: requirement to run installScript on CSS without operator role --> Updated PWC_TOBIGINT.sql (single file impacted)  
