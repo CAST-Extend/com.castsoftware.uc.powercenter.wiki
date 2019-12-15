@@ -10,7 +10,7 @@ This extension provides a support for **Informatica PowerCenter** analysis, most
 # Supported AIP Versions 
 | AIP version  | supported | comment                                                   |
 | ------------ |:---------:|-----------------------------------------------------------|
-| **AIP 8.3.3+**  | ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)      |        |
+| **AIP 8.3.3+**  | ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)      |including 8.3.6, 8.3.18 |
 | AIP 8.2.x    | ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)        |        |
 
 
