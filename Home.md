@@ -15,11 +15,12 @@ This extension provides a support for **Informatica PowerCenter** analysis, most
 
 
 # Introduction
-This extension has been documented on confluence, so each page is attached in extension's **doc** folder.
+This extension has been documented on confluence (CAST's Wiki), so each page is exported as PDF, and attached in extension's **doc** folder.     
+For internal staff, here is the reference on confluence : [CAST For PowerCenter](https://confluence.castsoftware.com/display/PSTS/CAST+For+PowerCenter)      
 
 # How to start ?
 1. **Download** the extension
-1. Manage extension
+1. Manage extension with Server Manager (this technology, being based on Universal Importer, is not supported by AIP Console).     
 1. Preprocessor source code using the preprocessor BAT file
 1. Deliver preprocessed source code thanks to DMT entry **"Generic Extractor"**    
 
