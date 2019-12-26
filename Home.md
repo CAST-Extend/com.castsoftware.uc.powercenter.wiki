@@ -15,17 +15,19 @@ This extension provides a support for **Informatica PowerCenter** analysis, most
 
 
 # Introduction
-This extension has been documented on confluence (CAST's Wiki), so each page is exported as PDF, and attached in extension's **doc** folder.     
-For internal staff, here is the reference on confluence : [CAST For PowerCenter](https://confluence.castsoftware.com/display/PSTS/CAST+For+PowerCenter)      
+This extension has been documented on confluence (CAST's Wiki), so each public page is exported as PDF, and attached inside the extension's **Doc** folder, instead of the current GitHub Wiki page.         
+
+
+For internal staff, here is the reference URL on confluence : [CAST For PowerCenter](https://confluence.castsoftware.com/display/PSTS/CAST+For+PowerCenter)      
 
 # How to start ?
 1. **Download** the extension
-1. Manage extension with Server Manager (this technology, being based on Universal Importer, is not supported by AIP Console).     
+1. Manage extension with Server Manager (this technology, being based on Universal Importer, is not supported by AIP Console as of release 1.13, december 2019).     
 1. Preprocessor source code using the preprocessor BAT file
 1. Deliver preprocessed source code thanks to DMT entry **"Generic Extractor"**    
 
 # Content of this extension
-## Content of [Doc]
+## Content of [Doc] folder    
 1. **1. PWC DeliveryGuide v2.3.3.pdf**
 1. **2. PWC Installation Guide v2.3.3.pdf**
 1. **3. PWC Analysis Guide v2.3.3.pdf**
