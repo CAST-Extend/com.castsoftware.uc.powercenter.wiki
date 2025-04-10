@@ -10,7 +10,7 @@ This extension provides a support for **Informatica PowerCenter** analysis, most
 # Supported AIP Versions 
 | AIP version  | supported | comment                                                   |
 | ------------ |:---------:|-----------------------------------------------------------|
-| **AIP 8.4.x**  | ![Not Supported](https://github.com/CAST-Extend/resourceALT/blob/master/error.png)      |Ass. model loading KO in 8.4.0 & 8.4.1 |
+| **AIP 8.4.2+**  | ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)      |Requires 2.4.0 and AIP Core 8.4.2 |
 | **AIP 8.3.3+**  | ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)      |including 8.3.6, 8.3.16, 8.3.18, 8.3.44 |
 | AIP 8.2.x    | ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)        |        |
 
@@ -29,7 +29,7 @@ For internal staff, here is the reference URL on confluence : [CAST For PowerCen
 
 # Content of this extension
 ## Content of [Doc] folder    
-1. **1. PWC DeliveryGuide v2.3.3.pdf**
+1. **1. PWC DeliveryGuide v2.4.0.pdf**
 1. **2. PWC Installation Guide v2.3.3.pdf**
 1. **3. PWC Analysis Guide v2.3.3.pdf**
 1. **7. PWC Frequently Asked Questions v2.3.x.pdf**
