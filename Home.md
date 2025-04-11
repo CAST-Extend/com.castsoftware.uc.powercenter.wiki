@@ -10,15 +10,15 @@ This extension provides a support for **Informatica PowerCenter** analysis, most
 # Supported AIP Versions 
 | AIP version  | supported | comment                                                   |
 | ------------ |:---------:|-----------------------------------------------------------|
-| **AIP 8.4.3+**  | ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)      |Requires 2.4.0 and AIP Core 8.4.3 |
+| **AIP 8.4.3+**  | ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)      |Requires AIP Core 8.4.3 and PowerCenter 2.4.0 |
 | **AIP 8.3.3+**  | ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)      |including 8.3.6, 8.3.16, 8.3.18, 8.3.44 |
 | AIP 8.2.x    | ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)        |        |
 
-# Supported CMS/Console Versions 
-| CMS/Console version    | onboarding | reanalysis | comment                                                   |
+# Supported Console Versions 
+| Console version    | onboarding | reanalysis | comment                                                   |
 | ---------------------- |:----------:|:----------:|-----------------------------------------------------------|
 | Imaging Console 3.3.0+ | ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)      |![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)      |Requires AIP Core 8.4.3 and PowerCenter 2.4.0 |
-| Imaging Console 2.x.y  | ![Unsupported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) **  |![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)      |With AIP Core 8.3.3+ till 8.3.59 |
+| Imaging Console 2.x.y  | ![Unsupported](https://github.com/CAST-Extend/resourceALT/blob/master/error.png) **  |![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)      |With AIP Core 8.3.3+ till 8.3.59 |
 
 ** : use CAST MS 8.3.x for onboarding, through DMT entry 'Generic Extractor'.
 
