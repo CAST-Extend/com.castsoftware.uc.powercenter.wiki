@@ -18,7 +18,8 @@ This extension provides a support for **Informatica PowerCenter** analysis, most
 | Console version    | onboarding | reanalysis | comment                                                   |
 | ---------------------- |:----------:|:----------:|-----------------------------------------------------------|
 | Imaging Console 3.3.0+ | ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)      |![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)      |Requires AIP Core 8.4.3 and PowerCenter 2.4.0 |
-| Imaging Console 2.x.y  | ![Unsupported](https://github.com/CAST-Extend/resourceALT/blob/master/error.png) **  |![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)      |With AIP Core 8.3.3+ till 8.3.59 |
+| Imaging Console 2.x.y-funcrel  | ![Unsupported](https://github.com/CAST-Extend/resourceALT/blob/master/error.png) **  |![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)      |With AIP Core 8.3.3+ till 8.3.59 and any releases of PowerCenter extension|
+| Imaging Console 1.x.y-funcrel  | ![Unsupported](https://github.com/CAST-Extend/resourceALT/blob/master/error.png) **  |![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)      |With AIP Core 8.3.3+ till 8.3.59 and any releases of PowerCenter extension|
 
 ** : use CAST MS 8.3.x for onboarding, through DMT entry 'Generic Extractor'.
 
@@ -26,13 +27,17 @@ This extension provides a support for **Informatica PowerCenter** analysis, most
 This extension has been documented on confluence (CAST's Wiki), so each public page is exported as PDF, and attached inside the extension's **Doc** folder, instead of the current GitHub Wiki page.         
 
 
-For internal staff, here is the reference URL on confluence : [CAST For PowerCenter](https://confluence.castsoftware.com/display/PSTS/CAST+For+PowerCenter)      
+For internal staff, here is the reference URL on confluence : [CAST For PowerCenter](https://cast-products.atlassian.net/wiki/spaces/PTS/pages/28431738/CAST+For+PowerCenter)      
 
-# How to start ?
+# How to start for AIP Core 8.3.x ?
 1. **Download** the extension
-1. Manage extension with Server Manager (this technology, being based on Universal Importer, is not supported by AIP Console as of release 1.13, december 2019).     
-1. Preprocessor source code using the preprocessor BAT file
-1. Deliver preprocessed source code thanks to DMT entry **"Generic Extractor"**    
+1. Manage extension with Server Manager (this technology, being based on Universal Importer, is not supported by AIP Console v1 nor v2, 2019-2025).     
+1. Preprocess the source code (PowerCenter export files) using the preprocessor BAT file
+1. Deliver preprocessed source code thanks to DMT entry **"Generic Extractor"**  
+
+# How to start for Imaging Console 3.3.0+ AIP Core 8.4.3+ ?  
+1. Preprocess the source code (PowerCenter export files) using the preprocessor BAT file --> on Windows.
+1. Deliver preprocessed source code in a Zip file or in a folder.  --> On Linux or Windows.
 
 # Content of this extension
 ## Content of [Doc] folder    
@@ -44,10 +49,9 @@ For internal staff, here is the reference URL on confluence : [CAST For PowerCen
 1. **CAST For PowerCenter - Quality Model.xlsx**
 1. **PowerCenter_metrics.chm**
 
-## Known Limitations
-* Does not support SQL Server as CAST Knowledge Base.     
-* The package has not been designed for Knowledge Discovery. Analysis is supposed to be standalone (without addition of sources nor targets, even when supported by AIP like databases).     
-* PowerCenter build SQL statements on the fly. They are not extracted since they stand in runtime logs. As such this dynamic SQL part is out of scope of current release.    
+## Known Limitations    
+* The package has not been designed for Knowledge Discovery. Analysis is supposed to be standalone (without addition of sources nor targets, even when supported by SQL Analyzer supported databases).     
+* PowerCenter build SQL statements on the fly. They are not extracted since they lie in runtime logs. As such this dynamic SQL part is out of scope of current release.    
 
 ## Release Notes
 
@@ -64,6 +68,7 @@ For internal staff, here is the reference URL on confluence : [CAST For PowerCen
 * FIXED SCRAIP-35019: requirement to run installScript on CSS without operator role --> Updated PWC_TOBIGINT.sql (single file impacted)  
 
 ## Version 2.4.0 Release Notes
+* First release compatible for onboarding with Imaging Console (or the reverse). 
 * Enriched CentralModel_730_reduced.xml to provide a default value for column METRIC_OPTIONS, due to 8.4' CASTServerManager.jar requirements (different from ServMan.exe ones)
 * Added Linux compatibility in plugin.nuspec tags (Linux for deep analysis only, the manual Preprocessing still must be performed on Windows)
 * updated all included documentation (PDF files) for Imaging Console 8.4.x onboarding.
