@@ -10,10 +10,17 @@ This extension provides a support for **Informatica PowerCenter** analysis, most
 # Supported AIP Versions 
 | AIP version  | supported | comment                                                   |
 | ------------ |:---------:|-----------------------------------------------------------|
-| **AIP 8.4.2+**  | ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)      |Requires 2.4.0 and AIP Core 8.4.2 |
+| **AIP 8.4.3+**  | ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)      |Requires 2.4.0 and AIP Core 8.4.3 |
 | **AIP 8.3.3+**  | ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)      |including 8.3.6, 8.3.16, 8.3.18, 8.3.44 |
 | AIP 8.2.x    | ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)        |        |
 
+# Supported CMS/Console Versions 
+| CMS/Console version    | onboarding | reanalysis | comment                                                   |
+| ---------------------- |:----------:|:----------:|-----------------------------------------------------------|
+| Imaging Console 3.3.0+ | ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)      |![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)      |Requires AIP Core 8.4.3 and PowerCenter 2.4.0 |
+| Imaging Console 2.x.y  | ![Unsupported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) **  |![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)      |With AIP Core 8.3.3+ till 8.3.59 |
+
+** : use CAST MS 8.3.x for onboarding, through DMT entry 'Generic Extractor'.
 
 # Introduction
 This extension has been documented on confluence (CAST's Wiki), so each public page is exported as PDF, and attached inside the extension's **Doc** folder, instead of the current GitHub Wiki page.         
@@ -58,4 +65,4 @@ For internal staff, here is the reference URL on confluence : [CAST For PowerCen
 
 ## Version 2.4.0 Release Notes
 * Enriched CentralModel_730_reduced.xml to provide a default value for column METRIC_OPTIONS, due to 8.4' CASTServerManager.jar requirements (different from ServMan.exe ones)
-* Added Linux compatibility in plugn.nuspec tags
+* Added Linux compatibility in plugin.nuspec tags
