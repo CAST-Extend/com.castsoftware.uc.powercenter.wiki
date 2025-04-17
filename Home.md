@@ -72,3 +72,6 @@ For internal staff, here is the reference URL on confluence : [CAST For PowerCen
 * Enriched CentralModel_730_reduced.xml to provide a default value for column METRIC_OPTIONS, due to 8.4' CASTServerManager.jar requirements (different from ServMan.exe ones)
 * Added Linux compatibility in plugin.nuspec tags (Linux for deep analysis only, the manual Preprocessing still must be performed on Windows)
 * updated all included documentation (PDF files) for Imaging Console 8.4.x onboarding.
+
+## Version 2.4.1 Release Notes
+* Updated the embedded documentation (in Doc folder)  
