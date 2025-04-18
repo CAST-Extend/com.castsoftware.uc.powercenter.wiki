@@ -17,14 +17,18 @@ This extension provides a support for **Informatica PowerCenter** analysis, most
 # Supported Console Versions 
 | Console version    | onboarding | reanalysis | comment                                                   |
 | ---------------------- |:----------:|:----------:|-----------------------------------------------------------|
-| Imaging Console 3.3.0+ | ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)      |![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)      |Requires AIP Core 8.4.3 and PowerCenter 2.4.0 |
+| Imaging Console 3.3.0-beta1+ | ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)      |![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)      |Requires AIP Core 8.4.3 and PowerCenter 2.4.0 |
 | Imaging Console 2.x.y-funcrel  | ![Unsupported](https://github.com/CAST-Extend/resourceALT/blob/master/error.png) **  |![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)      |With AIP Core 8.3.3+ till 8.3.59 and any releases of PowerCenter extension|
 | Imaging Console 1.x.y-funcrel  | ![Unsupported](https://github.com/CAST-Extend/resourceALT/blob/master/error.png) **  |![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)      |With AIP Core 8.3.3+ till 8.3.59 and any releases of PowerCenter extension|
 
 ** : use CAST MS 8.3.x for onboarding, through DMT entry 'Generic Extractor'.
 
 # Introduction
-This extension has been documented on confluence (CAST's Wiki), so each public page is exported as PDF, and attached inside the extension's **Doc** folder, instead of the current GitHub Wiki page.         
+This extension has been documented on Confluence (CAST's Wiki), so each public page is exported as PDF, and attached inside the extension's **Doc** folder, instead of the traditional GitHub Wiki page. 
+Common PDF are at the root of the Doc folder.
+Specific PDF are stored in 2 sub-folders: 
+- Specific to CMS - AIP 8.3.x  
+- Specific to Imaging v3 - Core 8.4  
 
 
 For internal staff, here is the reference URL on confluence : [CAST For PowerCenter](https://cast-products.atlassian.net/wiki/spaces/PTS/pages/28431738/CAST+For+PowerCenter)      
@@ -42,12 +46,15 @@ For internal staff, here is the reference URL on confluence : [CAST For PowerCen
 # Content of this extension
 ## Content of [Doc] folder    
 1. **1. PWC DeliveryGuide v2.4.0.pdf**
-1. **2. PWC Installation Guide v2.3.3.pdf**
-1. **3. PWC Analysis Guide v2.3.3.pdf**
 1. **7. PWC Frequently Asked Questions v2.3.x.pdf**
 1. **8. PWC Workaround for incompatible versions v2.3.x.pdf**
 1. **CAST For PowerCenter - Quality Model.xlsx**
 1. **PowerCenter_metrics.chm**
+### Content of [Doc\Specific to CMS - AIP 8.3.x] folder  
+1. **2. PWC Installation Guide v2.3.3.pdf**  
+1. **3. PWC Analysis Guide v2.3.3.pdf**  
+### Content of [Doc\Specific to Imaging v3 - Core 8.4] folder    
+1. **3b. PWC Analysis Guide (Imaging v3 - Core 8.4).pdf**  
 
 ## Known Limitations    
 * The package has not been designed for Knowledge Discovery. Analysis is supposed to be standalone (without addition of sources nor targets, even when supported by SQL Analyzer supported databases).     
@@ -68,10 +75,11 @@ For internal staff, here is the reference URL on confluence : [CAST For PowerCen
 * FIXED SCRAIP-35019: requirement to run installScript on CSS without operator role --> Updated PWC_TOBIGINT.sql (single file impacted)  
 
 ## Version 2.4.0 Release Notes
-* First release compatible for onboarding with Imaging Console (or the reverse). 
+* First release compatible for onboarding with Imaging Console (or the reverse ;-) ). 
 * Enriched CentralModel_730_reduced.xml to provide a default value for column METRIC_OPTIONS, due to 8.4' CASTServerManager.jar requirements (different from ServMan.exe ones)
 * Added Linux compatibility in plugin.nuspec tags (Linux for deep analysis only, the manual Preprocessing still must be performed on Windows)
-* updated all included documentation (PDF files) for Imaging Console 8.4.x onboarding.
+
 
 ## Version 2.4.1 Release Notes
-* Updated the embedded documentation (in Doc folder)  
+* Updated all included documentation (PDF files in Doc folder) for Imaging Console V3.3.0 onboarding.
+ 
