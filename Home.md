@@ -15,9 +15,11 @@ This extension provides a support for **Informatica PowerCenter** analysis, most
 | AIP 8.2.x    | ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)        |        |
 
 # Supported Console Versions 
-| Console version    | onboarding | reanalysis | comment                                                   |
-| ---------------------- |:----------:|:----------:|-----------------------------------------------------------|
-| Imaging Console 3.3.0-beta1+ | ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)      |![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)      |Requires AIP Core 8.4.3 and PowerCenter 2.4.0 |
+| Console version              | onboarding | reanalysis | comment                                                   |
+| ---------------------------- |:----------:|:----------:|-----------------------------------------------------------|
+| Imaging Console 3.6.7-funcrel| ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)      |![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)      |Requires AIP Core 8.4.3+ , **Profiler 1.9.9** and PowerCenter 2.4.0+ |
+| Imaging Console 3.x.y-funcrel| ![Unsupported](https://github.com/CAST-Extend/resourceALT/blob/master/error.png)      |![Unsupported](https://github.com/CAST-Extend/resourceALT/blob/master/error.png)      | **Profiler up to 1.9.8**  |
+| Imaging Console 3.3.0-beta1+ | ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)      |![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)      |Requires AIP Core 8.4.3 and PowerCenter 2.4.0+ |
 | Imaging Console 2.x.y-funcrel  | ![Unsupported](https://github.com/CAST-Extend/resourceALT/blob/master/error.png) **  |![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)      |With AIP Core 8.3.3+ till 8.3.59 and any releases of PowerCenter extension|
 | Imaging Console 1.x.y-funcrel  | ![Unsupported](https://github.com/CAST-Extend/resourceALT/blob/master/error.png) **  |![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)      |With AIP Core 8.3.3+ till 8.3.59 and any releases of PowerCenter extension|
 
